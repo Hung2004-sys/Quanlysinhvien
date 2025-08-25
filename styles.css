@@ -1,0 +1,152 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Toàn bộ trang */
+body {
+    background-color: #f9f9f9;
+    color: #000;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Dark mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1; /* chữ sáng rõ */
+    font-weight: bold;
+}
+
+/* Header */
+header {
+    background: #4CAF50;
+    color: #000;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #388E3C;
+}
+
+/* Header Dark mode */
+body.dark-mode header {
+    background: #2E7D32;
+    color: #fff;
+    border-bottom: 4px solid #1B5E20;
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* User info */
+.user-info {
+    font-size: 14px;
+}
+
+.user-info a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* User info Dark mode */
+body.dark-mode .user-info a {
+    color: #90CAF9;
+}
+
+.user-info a:hover {
+    text-decoration: underline;
+}
+
+/* Nút Dark Mode */
+#toggleDark {
+    margin-left: 15px;
+    padding: 5px 10px;
+    background: #fff;
+    border: 1px solid #333;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Nút Dark Mode trong nền tối */
+body.dark-mode #toggleDark {
+    background: #333;
+    color: #fff;
+    border: 1px solid #aaa;
+}
+
+/* Main */
+main {
+    padding: 20px;
+}
+
+main h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Menu dạng lưới */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+/* Card menu */
+.menu-item {
+    background: #fff;
+    color: #000;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+/* Card trong dark mode */
+body.dark-mode .menu-item {
+    background: #1e1e1e;
+    color: #fff;
+    border: 2px solid #444;
+}
+
+.menu-item span {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.menu-item:hover {
+    background: #e0f7fa;
+    border-color: #26a69a;
+    transform: translateY(-3px);
+}
+
+/* Card hover Dark mode */
+body.dark-mode .menu-item:hover {
+    background: #333;
+    border-color: #4FC3F7;
+}
+.btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn.add {
+    background: green;
+    color: white;
+}
